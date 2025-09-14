@@ -1,0 +1,23 @@
+* {
+    background-color: forestgreen;
+}
+
+ol {
+    background-color: aqua;
+}
+
+li {
+    color: chocolate;
+}
+
+#first {
+    color: cornflowerblue;
+}
+
+.second {
+    color:lightcoral;
+}
+
+.font{
+    font-size: 25px;
+}

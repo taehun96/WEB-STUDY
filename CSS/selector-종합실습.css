@@ -1,0 +1,62 @@
+
+h3:hover {
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+textarea {
+    height: 120px;
+    font-size: 15px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid black;;
+}
+textarea:focus {
+    background-color: #ffe4e1; 
+    outline: black;
+    border: 3px solid black
+}
+
+input[type="checkbox"] {
+    margin-left: 5px;
+}
+#red:checked + label {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+#blue:checked + label {
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+#yellow:checked + label {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+button {
+    float: right;
+    background-color: #f06969;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    border: white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button:active {
+    background-color:darkgrey;
+    color: pink;
+}

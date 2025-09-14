@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실습2 form만들기 실습</title>
+</head>
+<body>
+    <form>
+        <h1>설문조사</h1>
+        <div>
+            <label for="name">이름</label>
+            <input type="text" id="name" /><br/>
+        </div>
+
+        <div>
+            <label for="user-email">이메일</label>
+            <input type="email" id="user-email" placeholder="love@example.com" /><br/>
+        </div>
+        
+        <h2>나이</h2>
+        <label for="teen"><input type="radio" name="age" id="teen" value="10대" checked> 10대</label>
+        <label for="twenty"><input type="radio" name="age" id="twenty" value="20대"> 20대</label>
+        <label for="thirty"><input type="radio" name="age" id="thirty" value="30대"> 30대</label>
+        <label for="fourty"><input type="radio" name="age" id="fourty" value="40대"> 40대</label>
+        <label for="fifthy"><input type="radio" name="age" id="fifthy" value="50대"> 50대</label>
+        <label for="sixthy"><input type="radio" name="age" id="sixthy" value="60대"> 60대 이상</label><br/>
+
+        <h2>원하는 강의(복수응답 가능합니다.)</h2>
+        <label for="html"><input type="checkbox" name="lecture" id="html" value="html" checked> html</label>
+        <label for="javascript"><input type="checkbox" name="lecture" id="javascript" value="javascript"> javascript</label>
+        <label for="css"><input type="checkbox" name="lecture" id="css" value="css"> css</label>
+        <br/>
+        <textarea name="comment" rows="10" cols="30" placeholder="하고 싶은 말을 써주세요 :)"></textarea>
+        <br/>
+
+        <input type="submit" value="제출">
+    </form>
+</body>
+</html>

@@ -1,0 +1,36 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 150px);
+}
+
+.item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.item1 { 
+    grid-column: auto / span 6; 
+    background: #F94144; }
+.item2 { 
+    grid-row: auto / span 2; 
+    background: #F3722C; }
+.item3 { 
+    grid-column: 2 / 6; 
+    background: #F9C74F; }
+.item4 { 
+    grid-row: auto / span 2;
+    background: #43AA8B; }
+.item5 { 
+    grid-column: auto / span 2; 
+    background: #F8961E; }
+.item6 { 
+    grid-column: auto / span 2;
+    background: #90BE6D; }
+.item7 { 
+    grid-column: auto / span 6; 
+    background: #4444FF; }
+

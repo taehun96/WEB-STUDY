@@ -1,0 +1,30 @@
+div {
+    width: 250px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.box1 {
+    border-width: 5px;
+    border-style: solid;
+}
+
+.box2 {
+    border-width: 5px;
+    border-style: dashed;
+}
+
+.box3 {
+    border-width: 4px;
+    border-style: solid;
+    border-color:cornflowerblue;
+}
+
+.box4 {
+    border-top: 5px solid cornflowerblue;
+    border-right: 5px dashed chocolate;
+    border-bottom: 5px dotted lightcoral;
+    border-left: 5px double lightgreen;
+}

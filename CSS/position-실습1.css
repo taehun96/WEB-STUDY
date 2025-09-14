@@ -1,0 +1,39 @@
+.container {
+    position: relative;   /* absolute의 기준이 됨 */
+    width: 500px;
+    height: 500px;
+    border: 3px solid black;
+    margin: 20px;
+    background-color: white;
+}
+
+.item {
+    width: 80px;
+    height: 80px;
+    border: 2px solid black;
+    text-align: center;
+    align-content: center;
+    font-weight: bold;
+    color: white;
+}
+
+.item1 {
+    background-color:dodgerblue;
+    position: relative;
+    left: 50px;
+    top: 30px;
+}
+
+.item2 {
+    background-color:darkgreen;
+    position: absolute;
+    right: 30px;
+    bottom: 100px;
+}
+
+.item3 {
+    background-color: mediumpurple;
+    position: fixed;
+    right: 100px;
+    top: 100px;
+}
